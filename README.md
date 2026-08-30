@@ -9,9 +9,9 @@ remover) e um frontend estático simples que consome essa API.
 
 ## Objetivo
 
-Servir como estudo de caso para demonstrar, na prática, conceitos de DevOps e
-Integração Contínua: versionamento com Git/GitHub, uso de branches e Pull Requests,
-containerização com Docker e automação de build/testes com um pipeline de CI.
+Demonstrar, na prática, a adoção de uma esteira de DevOps completa: versionamento
+com Git/GitHub, uso de branches e Pull Requests, containerização com Docker e
+automação de build/testes com um pipeline de Integração Contínua.
 
 ## Tecnologias utilizadas
 
