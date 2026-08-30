@@ -13,7 +13,8 @@ function createApp(store = memoryStore) {
 }
 
 if (require.main === module) {
-  const app = createApp();
+  const store = process.env.PGHOST ? require('./db/pgStore') : memoryStore;
+  const app = createApp(store);
   const port = process.env.PORT || 3000;
   app.listen(port, () => console.log(`To-Do API listening on port ${port}`));
 }
