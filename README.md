@@ -80,6 +80,34 @@ tarefas no PostgreSQL.
 npm test
 ```
 
+## Por que usar containers neste projeto?
+
+A CodeFactory Solutions enfrentava um onboarding lento: cada novo desenvolvedor
+perdia tempo configurando manualmente Node.js, PostgreSQL e variáveis de ambiente
+na própria máquina, muitas vezes com versões diferentes das usadas pelo resto do
+time. O uso de containers resolve exatamente esse tipo de problema:
+
+- **Ambiente consistente e reprodutível** — a aplicação e o banco de dados rodam
+  sempre com as mesmas versões, independentemente do sistema operacional ou das
+  ferramentas já instaladas na máquina do desenvolvedor.
+- **Onboarding rápido** — um novo membro da equipe sobe o ambiente completo (API
+  + PostgreSQL) com um único comando (`docker compose up --build`), sem precisar
+  instalar e configurar um banco de dados localmente.
+- **Isolamento** — a aplicação e o banco rodam em containers separados, evitando
+  conflitos com outros serviços já instalados na máquina.
+- **Paridade entre desenvolvimento e produção** — a mesma imagem Docker construída
+  localmente pode ser usada em outros ambientes (teste, homologação, produção),
+  reduzindo o clássico problema de "na minha máquina funciona".
+- **Facilidade de integração com CI** — o pipeline de Integração Contínua
+  também constrói a imagem Docker a cada push, garantindo que o Dockerfile
+  permaneça sempre válido.
+
+Neste projeto, dois containers são utilizados via `docker-compose.yml`:
+
+1. **`app`** — executa a API Node.js/Express, construída a partir do `Dockerfile`.
+2. **`db`** — executa o PostgreSQL, já inicializado com a tabela `tasks` a partir
+   do script `src/db/init.sql`.
+
 ## Licença
 
 Este projeto está licenciado sob os termos da licença MIT. Veja o arquivo
