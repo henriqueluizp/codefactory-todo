@@ -9,9 +9,10 @@ remover) e um frontend estático simples que consome essa API.
 
 ## Objetivo
 
-Demonstrar, na prática, a adoção de uma esteira de DevOps completa: versionamento
-com Git/GitHub, uso de branches e Pull Requests, containerização com Docker e
-automação de build/testes com um pipeline de Integração Contínua.
+Aplicar na prática os principais pilares de uma esteira de DevOps completa:
+versionamento com Git/GitHub, colaboração via branches e Pull Requests,
+containerização com Docker e automação de build/testes com um pipeline de
+Integração Contínua.
 
 ## Tecnologias utilizadas
 
