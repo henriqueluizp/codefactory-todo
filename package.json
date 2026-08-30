@@ -1,0 +1,19 @@
+{
+  "name": "codefactory-todo",
+  "version": "0.1.0",
+  "description": "Aplicação de lista de tarefas (To-Do List) para o projeto prático de DevOps da CodeFactory Solutions.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
